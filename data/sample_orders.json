@@ -1,0 +1,55 @@
+[
+  {
+    "customernumber1": "ORD-2025-001",
+    "waybillnumber": "EV2145664012CN",
+    "channelid": "HK_DHL",
+    "status": "in_transit",
+    "created_date": "2025-12-16T10:00:00",
+    "consignee": {
+      "name": "John Smith",
+      "address": "123 Main St",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zipcode": "90001",
+      "country": "US",
+      "phone": "+1-234-567-8900"
+    },
+    "weight": 5.0,
+    "items": [
+      {
+        "name": "手机壳",
+        "en_name": "Phone Case",
+        "quantity": 20,
+        "weight": 0.25,
+        "value": 5.0
+      }
+    ]
+  },
+  {
+    "customernumber1": "ORD-2025-002",
+    "waybillnumber": "EV2145664013CN",
+    "channelid": "HK_FEDEX",
+    "status": "delivered",
+    "created_date": "2025-12-10T14:30:00",
+    "consignee": {
+      "name": "Emily Brown",
+      "address": "456 Oak Avenue",
+      "city": "London",
+      "state": "England",
+      "zipcode": "SW1A 1AA",
+      "country": "GB",
+      "phone": "+44-20-1234-5678"
+    },
+    "weight": 2.5,
+    "items": [
+      {
+        "name": "耳机",
+        "en_name": "Headphones",
+        "quantity": 5,
+        "weight": 0.5,
+        "value": 25.0
+      }
+    ]
+  }
+]
+

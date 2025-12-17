@@ -1,0 +1,67 @@
+# Logistics Agent Configuration
+
+# API Configuration
+api:
+  base_url: "http://www.cntodd.top"
+  timeout: 30
+  max_retries: 3
+  retry_delay: 1.0
+
+# Mock API Settings
+# 注意：这些是测试凭证，生产环境请通过 .env 文件配置
+mock:
+  enabled: true
+  generate_realistic_data: true
+  customer_code: "KJHB"
+  api_token: "demo-token-please-replace"
+
+# Agent Configuration
+agent:
+  name: "logistics_assistant"
+  model: "gemini-2.0-flash-exp"
+  temperature: 0.7
+  max_tokens: 8192
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan> - <level>{message}</level>"
+  file_enabled: true
+  file_path: "logs/logistics_agent.log"
+  rotation: "10 MB"
+  retention: "7 days"
+
+# UI Configuration
+ui:
+  cli:
+    enabled: true
+    show_tool_calls: true
+  web:
+    enabled: true
+    port: 8501
+    title: "物流 AI 代理系统"
+
+# Validation Rules
+validation:
+  weight:
+    min: 0.01
+    max: 10000
+    unit: "kg"
+  dimensions:
+    min: 1
+    max: 500
+    unit: "cm"
+  order:
+    customer_number_max_length: 50
+    required_fields:
+      - channelid
+      - customernumber1
+      - number
+      - forecastweight
+      - countrycode
+      - consigneename
+      - consigneeaddress1
+      - consigneecity
+      - consigneezipcode
+      - consigneeprovince
+

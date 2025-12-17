@@ -1,0 +1,63 @@
+[
+  {
+    "id": "HK_DHL",
+    "name": "香港DHL快递",
+    "type": "express",
+    "supported_countries": ["US", "GB", "DE", "FR", "CA", "AU", "JP", "KR"],
+    "max_weight": 70,
+    "base_rate": 45,
+    "per_kg_rate": 8,
+    "estimated_days": "3-5",
+    "supports_battery": true,
+    "supports_liquid": false
+  },
+  {
+    "id": "HK_FEDEX",
+    "name": "香港FedEx快递",
+    "type": "express",
+    "supported_countries": ["US", "GB", "DE", "FR", "CA", "AU", "JP"],
+    "max_weight": 68,
+    "base_rate": 50,
+    "per_kg_rate": 9,
+    "estimated_days": "2-4",
+    "supports_battery": true,
+    "supports_liquid": false
+  },
+  {
+    "id": "HK_TNT",
+    "name": "香港TNT快递",
+    "type": "express",
+    "supported_countries": ["GB", "DE", "FR", "IT", "ES", "NL"],
+    "max_weight": 70,
+    "base_rate": 42,
+    "per_kg_rate": 7.5,
+    "estimated_days": "4-6",
+    "supports_battery": false,
+    "supports_liquid": false
+  },
+  {
+    "id": "SZ_ECONOMY",
+    "name": "深圳经济专线",
+    "type": "economy",
+    "supported_countries": ["US", "GB", "DE", "FR", "CA", "AU"],
+    "max_weight": 30,
+    "base_rate": 28,
+    "per_kg_rate": 4.5,
+    "estimated_days": "7-12",
+    "supports_battery": true,
+    "supports_liquid": true
+  },
+  {
+    "id": "CN_POST",
+    "name": "中国邮政小包",
+    "type": "postal",
+    "supported_countries": ["US", "GB", "DE", "FR", "CA", "AU", "JP", "KR", "RU"],
+    "max_weight": 2,
+    "base_rate": 15,
+    "per_kg_rate": 3,
+    "estimated_days": "15-30",
+    "supports_battery": false,
+    "supports_liquid": false
+  }
+]
+

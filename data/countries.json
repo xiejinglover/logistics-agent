@@ -1,0 +1,15 @@
+[
+  {"code": "US", "name": "美国", "en_name": "United States", "remote_postcodes": ["99", "96"]},
+  {"code": "GB", "name": "英国", "en_name": "United Kingdom", "remote_postcodes": ["HS", "IV", "KW", "PA", "PH", "ZE"]},
+  {"code": "CA", "name": "加拿大", "en_name": "Canada", "remote_postcodes": ["X0", "X1"]},
+  {"code": "AU", "name": "澳大利亚", "en_name": "Australia", "remote_postcodes": ["08", "09", "28", "29"]},
+  {"code": "DE", "name": "德国", "en_name": "Germany", "remote_postcodes": []},
+  {"code": "FR", "name": "法国", "en_name": "France", "remote_postcodes": ["20", "97", "98"]},
+  {"code": "IT", "name": "意大利", "en_name": "Italy", "remote_postcodes": []},
+  {"code": "ES", "name": "西班牙", "en_name": "Spain", "remote_postcodes": ["35", "38", "51", "52"]},
+  {"code": "JP", "name": "日本", "en_name": "Japan", "remote_postcodes": []},
+  {"code": "KR", "name": "韩国", "en_name": "South Korea", "remote_postcodes": []},
+  {"code": "RU", "name": "俄罗斯", "en_name": "Russia", "remote_postcodes": []},
+  {"code": "NL", "name": "荷兰", "en_name": "Netherlands", "remote_postcodes": []}
+]
+
